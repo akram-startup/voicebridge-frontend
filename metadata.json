@@ -1,0 +1,6 @@
+{
+  "name": "VoiceBridge",
+  "description": "Turn OpenAPI YAML specifications into response-verified, guardrailed LangChain AI agents, conversational chat interfaces, and voice microservices.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
